@@ -23,7 +23,7 @@ A simple web application to track daily expenses, categorize them, and generate 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/expense-tracker.git
+   git clone https://github.com/aadim-alt/Tracker.git
    cd expense-tracker
    ```
 
