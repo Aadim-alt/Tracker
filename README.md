@@ -30,7 +30,7 @@ A simple web application to track daily expenses, categorize them, and generate 
 2. Create a virtual environment:
    ```bash
    python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   source venv/bin/activate  # On Windows: venv\Scripts\activate #i use linux
    ```
 
 3. Install dependencies:
